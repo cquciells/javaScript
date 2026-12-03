@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-HTML</title>
+</head>
+<body>
+    <h1>Взаємодія JavaScript HTML</h1>
+    <input type="number" id="num1" />
+    <input type="number" id="num2" />
+    <button onclick="sum()">+</button>
+    <button onclick="subtract()">-</button>
+    <button onclick="multiply()">*</button>
+    <button onclick="divide()">/</button>
+    <span id="result"></span>
+    <br/>
+<p>
+    Найпростіший спосіб взаємодіяти з елементом - це задати йому
+    атрибут id. При цьому звернення до цього елемента буде аналогічним як до змінної
+    з тим же іменем.
+</p>
+<script>
+    function sum() {
+        var x =Number(num1.value);
+        var y =Number(num2.value);
+        result.innerText = `${x} + ${y} = ${x + y}`;
+    }
+
+    function subtract() {
+        var x =Number(num1.value);
+        var y =Number(num2.value);
+        result.innerText = `${x} - ${y} = ${x - y}`;
+    }
+    function multiply() {
+        var x =Number(num1.value);
+        var y =Number(num2.value);
+        result.innerText = `${x} * ${y} = ${x * y}`;
+    }
+    function divide() {
+        var x =Number(num1.value);
+        var y =Number(num2.value);
+        result.innerText = `${x} / ${y} = ${x / y}`;
+    }
+</script>
+</body>
+</html>
