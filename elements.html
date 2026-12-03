@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JS-HTML</title>
+    <style>
+        #result {
+            white-space: pre-line;
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
 </head>
 <body>
     <h1>Взаємодія JavaScript HTML</h1>
     <input type="number" id="num1" />
     <input type="number" id="num2" />
-    <button onclick="sum()">+</button>
-    <button onclick="subtract()">-</button>
-    <button onclick="multiply()">*</button>
-    <button onclick="divide()">/</button>
+    <button onclick="calculate()">Обчислити</button>
     <span id="result"></span>
     <br/>
 <p>
@@ -21,26 +25,16 @@
     з тим же іменем.
 </p>
 <script>
-    function sum() {
-        var x =Number(num1.value);
-        var y =Number(num2.value);
-        result.innerText = `${x} + ${y} = ${x + y}`;
-    }
-
-    function subtract() {
-        var x =Number(num1.value);
-        var y =Number(num2.value);
-        result.innerText = `${x} - ${y} = ${x - y}`;
-    }
-    function multiply() {
-        var x =Number(num1.value);
-        var y =Number(num2.value);
-        result.innerText = `${x} * ${y} = ${x * y}`;
-    }
-    function divide() {
-        var x =Number(num1.value);
-        var y =Number(num2.value);
-        result.innerText = `${x} / ${y} = ${x / y}`;
+    function calculate() {
+        var x = Number(num1.value);
+        var y = Number(num2.value);
+        var lines = [
+            `${x} + ${y} = ${x + y}`,
+            `${x} - ${y} = ${x - y}`,
+            `${x} * ${y} = ${x * y}`,
+            y === 0 ? `${x} / ${y} = ділення на нуль неможливе` : `${x} / ${y} = ${x / y}`
+        ];
+        result.innerText = lines.join("\n");
     }
 </script>
 </body>
