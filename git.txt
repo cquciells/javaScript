@@ -32,8 +32,8 @@ CLI - Command Line Interface - інтерфейс взаємодії з прог
 шляхом її запуска з передачею додаткових параметрів. Зазвичай,
 засобами Терміналу (PowerShell, Bash)
 Наприклад,
-git config --global user.name "Your.Name"
-git config --global user.email "youremail@example.com"
+git config --global user.name "Anastasia"
+git config --global user.email "naastiaa894523@gmail.com"
 
 ---------------------------------------------------------
 Github - сайт, який надає місце для розміщення власних
