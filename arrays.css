@@ -1,0 +1,26 @@
+#taskDiv {
+    display: table;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+#taskDiv .row {
+    display: table-row;
+}
+
+#taskDiv .row span {
+    display: table-cell;
+    padding: 8px 14px;
+    border: 1px solid #686868;
+}
+
+#taskDiv .header {
+    background-color: #eb9ecb;
+    color: white;
+    font-weight: bold;
+}
+
+#taskDiv .row:nth-child(even):not(.header) {
+    background-color: #f2f2f2;
+}

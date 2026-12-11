@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arrays</title>
+    <link rel="stylesheet" href="arrays.css">
 </head>
 <body>
     <h1>Множинні дані. Масиви. Об'єкти</h1>
@@ -39,9 +40,21 @@
         ];
 
         var taskDiv = document.getElementById("taskDiv");
-        taskDiv.innerHTML = tasks[0].name + " - " + tasks[0].importance + "<br>" +
-                            tasks[1].name + " - " + tasks[1].importance + "<br>" +
-                            tasks[2].name + " - " + tasks[2].importance;
+
+        var html = '<div class="row header">' +
+           '<span>Завдання</span><span>Важливість</span>' +
+           '<span>Початок</span><span>Кінець</span><span>Тривалість</span></div>';
+
+        for (var i = 0; i < tasks.length; i++) {
+             html += '<div class="row">' +
+            '<span>' + tasks[i].name + '</span>' +
+            '<span>' + tasks[i].importance + '</span>' +
+            '<span>' + tasks[i].timeStart + '</span>' +
+            '<span>' + tasks[i].timeFinish + '</span>' +
+            '<span>' + tasks[i].duration + '</span></div>';
+        }
+
+        taskDiv.innerHTML = html;
     </script>
 </body>
 </html>
