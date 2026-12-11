@@ -35,3 +35,11 @@ function create() {
             div3.innerHTML += "🍎";
         } 
 }
+
+function count() {
+    var cnt = Number(input2.value);
+    div4.innerHTML = "";
+    for(let i = 1; i <= 9; i++) {
+        div4.innerHTML += `${i} × ${cnt} = ${i * cnt}<br>`;
+    }
+}
