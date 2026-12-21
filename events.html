@@ -49,11 +49,17 @@
     </div>
     <script>
         let interval = 2000;
+        let x = 0;
 
         block4.onclick = function() {
-            alert("+1");
+            alert(`${++x} clicks detected!`);
             interval -= 100;
         };
+
+        if (interval == 0) {
+            alert('Ви виграли!');
+            interval = 2000;
+        }
 
         function move() {
             let x = Math.round( Math.random() * 850 );
