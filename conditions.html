@@ -104,6 +104,7 @@
     <p>Умовні оператори можуть вкладатися один в інший.</p><br/>
     <button onclick="checkPassword()">Перевірити пароль</button>
     <button onclick="diagnostics()">Медична діагностика</button>
+    <button onclick="fan()">Перевірити вентилятор</button>
     <script>
         function diagnostics() {
             const t = Number(
@@ -141,6 +142,27 @@
                 alert('Пароль вірний');
             } else {
                 alert('Пароль невірний');
+            }
+        }
+
+        function fan() {
+            const t = Number(
+                prompt('Введіть температуру процесора')
+            );
+            if (t < 50.0) {
+                alert("Охолодження не потрібне.")
+            }
+            else if (t < 65.0) {
+                alert("Тихе охолодження.")
+            }
+            else if (t <= 75.0) {
+                alert("Середнє охолодження.")
+            }
+            else if (t <= 85.0) {
+                alert("Інтенсивне охолодження.")
+            }
+            else if (t >= 90.0) {
+                alert("Вимикання живлення.")
             }
         }
     </script>
